@@ -4,7 +4,7 @@ Türkiye genelinde **il**, **ilçe** ve **mahalle** (posta kodu dahiye) hiyerar�
 
 ## 📅 Son Güncelleme
 
-**Son güncelleme:** 28 Kasım 2026, 06:47
+**Son güncelleme:** 29 Kasım 2026, 06:05
 
 ## Veri özeti
 
